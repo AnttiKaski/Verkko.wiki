@@ -1,3 +1,5 @@
+### TCP/IP-verkon periaate
+
 ![320782073-47f85371-afa6-4e30-bff9-c954eba256db](https://github.com/AnttiKaski/Verkko/assets/122267595/f21ca14a-3968-4b0a-b962-2fc28ba920a2)
 
 Kuvassa on kuvattu koulun verkon ydinpalvelut yhden luokassa olevan koneen kannalta. Kone on Windows 11 -käyttöjärjestelmää käyttävä työasema. Kaaviossa on koneen TCP/IP-asetusten ikkuna ja siihen liittyvät palvelimet, joiden IP-osoitteet on saatu DHCP-palvelimelta.
