@@ -1,4 +1,4 @@
-### TCP/IP-verkon periaate
+# TCP/IP-verkon periaate
 
 ![320782073-47f85371-afa6-4e30-bff9-c954eba256db](https://github.com/AnttiKaski/Verkko/assets/122267595/f21ca14a-3968-4b0a-b962-2fc28ba920a2)
 
